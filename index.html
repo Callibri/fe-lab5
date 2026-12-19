@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ЛР №5: події та регулярні вирази">
+  <meta name="keywords" content="JavaScript, події, регулярні вирази, форма, таблиця">
+  <title>Тихенко М.Р., ІМ-42, ЛР №5, варіант 117</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Завдання 1. Форма з перевіркою (варіант 117 → рядок 12 табл. 1: рядки 1, 5, 7, 8, 9)</h2>
+  <form id="form" novalidate>
+    <div class="row" data-field="pib">
+      <label for="pib">1. ПІБ (Прізвище І.П.)</label>
+      <input id="pib" type="text" placeholder="Тихенко М.Р.">
+    </div>
+    <div class="row" data-field="idcard">
+      <label for="idcard">5. ID-card (ТТ №ЧЧЧЧЧЧ)</label>
+      <input id="idcard" type="text" placeholder="АВ №123456">
+    </div>
+    <div class="row" data-field="birth">
+      <label for="birth">7. Дата народження (ДД.ММ.РРРР)</label>
+      <input id="birth" type="text" placeholder="25.12.2005">
+    </div>
+    <div class="row" data-field="address">
+      <label for="address">8. Адреса (м. Назва)</label>
+      <input id="address" type="text" placeholder="м. Київ">
+    </div>
+    <div class="row" data-field="email">
+      <label for="email">9. e-mail (текст@текст.com)</label>
+      <input id="email" type="text" placeholder="mykola@kpi.com">
+    </div>
+    <button type="submit">Надіслати</button>
+  </form>
+
+  <h2>Завдання 2. Таблиця 6×6 (варіант 7: рядки через один)</h2>
+  <p>Колір для кліку: <input type="color" id="palette" value="#ff6b6b"></p>
+  <table id="grid"></table>
+
+  <script src="data.js"></script>
+  <script src="table.js"></script>
+</body>
+</html>
